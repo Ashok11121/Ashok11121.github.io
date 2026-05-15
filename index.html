@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashok Reddy | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --text-main: #f8fafc;
+    --text-muted: #cbd5e1;
+    --accent: #38bdf8;
+    --accent-hover: #0ea5e9;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-hover);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+header {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.greeting {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 5rem;
+    margin: 0;
+    line-height: 1.1;
+    background: linear-gradient(to right, #38bdf8, #818cf8);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+header h2 {
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--text-muted);
+    margin: 15px 0 40px 0;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    padding: 12px 30px;
+    border: 2px solid var(--accent);
+    border-radius: 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: var(--accent);
+    color: var(--bg-color);
+}
+
+section {
+    padding: 80px 0;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    position: relative;
+    display: inline-block;
+}
+
+section h2::after {
+    content: '';
+    position: absolute;
+    width: 60%;
+    height: 4px;
+    background-color: var(--accent);
+    bottom: -10px;
+    left: 0;
+    border-radius: 2px;
+}
+
+p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    max-width: 800px;
+}
+
+.skills-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill-badge {
+    background-color: var(--card-bg);
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.skill-badge:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    padding: 35px;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    border-color: rgba(56, 189, 248, 0.3);
+}
+
+.card h3 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    color: var(--text-main);
+}
+
+.card p {
+    font-size: 1rem;
+    flex-grow: 1;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.tag {
+    background-color: rgba(56, 189, 248, 0.1);
+    color: var(--accent);
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.timeline {
+    border-left: 3px solid rgba(56, 189, 248, 0.3);
+    padding-left: 30px;
+    margin-left: 15px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background-color: var(--accent);
+    border-radius: 50%;
+    left: -39px;
+    top: 5px;
+}
+
+.timeline-item h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.4rem;
+}
+
+.timeline-item h4 {
+    margin: 0 0 15px 0;
+    color: var(--accent);
+    font-weight: 400;
+}
+
+ul {
+    padding-left: 20px;
+    color: var(--text-muted);
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+@media (max-width: 768px) {
+    header h1 { font-size: 3.5rem; }
+    header h2 { font-size: 1.5rem; }
+    .social-links { flex-wrap: wrap; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="greeting">Hi, my name is</div>
+        <h1>Ashok Reddy</h1>
+        <h2>Java Developer | Full-Stack Engineer | Competitive Programmer</h2>
+        <div class="social-links" style="margin-top: 30px;">
+            <a href="https://github.com/Ashok11121" class="btn" target="_blank">GitHub</a>
+            <a href="https://www.codechef.com/users/vvit23bq1a0509" class="btn" target="_blank">CodeChef</a>
+            <a href="https://www.linkedin.com/in/allam-ashok-reddy" class="btn" target="_blank">LinkedIn</a>
+            <a href="mailto:your.email@example.com" class="btn">Contact Me</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a Software Engineer specializing in Java development and full-stack architecture. I thrive on building scalable, end-to-end applications using React and Spring Boot, with a heavy emphasis on writing optimized, algorithmically sound Java for the backend. From competitive programming to deploying web applications, I focus on delivering robust, high-quality technical solutions.</p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills-wrapper">
+            <div class="skill-badge">Java</div>
+            <div class="skill-badge">Python</div>
+            <div class="skill-badge">C++ & C</div>
+            <div class="skill-badge">React</div>
+            <div class="skill-badge">Spring Boot</div>
+            <div class="skill-badge">Node.js & Express</div>
+            <div class="skill-badge">SQL</div>
+            <div class="skill-badge">Git & GitHub</div>
+            <div class="skill-badge">AWS Cloud</div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3>Software Engineering Intern</h3>
+                <h4>CodeAlpha</h4>
+                <ul>
+                    <li>Successfully delivered structured internship tasks, managing version control and project documentation through GitHub.</li>
+                    <li>Applied core software engineering principles to develop, test, and deploy functional code repositories.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Featured Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Smart Kitchen Inventory</h3>
+                <p>An end-to-end full-stack web application designed to track and manage kitchen inventory in real-time with secure backend integrations.</p>
+                <div class="tags">
+                    <span class="tag">React</span>
+                    <span class="tag">Spring Boot</span>
+                    <span class="tag">PostgreSQL</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>AR-Based Learning App</h3>
+                <p>An interactive educational tool utilizing augmented reality to create immersive learning experiences and visualize complex concepts through 3D elements.</p>
+                <div class="tags">
+                    <span class="tag">Augmented Reality</span>
+                    <span class="tag">UI/UX</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Fasal-Guru</h3>
+                <p>A Python-based application utilizing isolated virtual environments for clean dependency management and execution.</p>
+                <div class="tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">Virtual Environments</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements">
+        <h2>Achievements & Focus</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Competitive Programming</h3>
+                <p>Active participant on the CodeChef platform, consistently solving complex algorithmic and data structure challenges across multiple programming languages.</p>
+            </div>
+            <div class="card">
+                <h3>Cloud & Data</h3>
+                <p>Actively pursuing knowledge in cloud computing architecture and data analysis, including dedicated preparation for AWS certifications.</p>
+            </div>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
